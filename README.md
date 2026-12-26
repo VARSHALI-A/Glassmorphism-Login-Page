@@ -1,28 +1,3 @@
-# 🔐 Glassmorphism Login Page
-
-A modern and responsive login page built using HTML, CSS and JavaScript.
-
-## ✨ Features
-- Glassmorphism UI Design
-- Email Input
-- Password Visibility Toggle
-- Remember Me
-- Forgot Password Alert
-- Responsive Design
-- Basic Form Validation
-
-## 🛠️ Technologies
-- HTML5
-- CSS3
-- JavaScript
-
-## 📸 Preview
-Open index.html in your browser to view the project.
-
-## 👩‍💻 Developer
-VARSHALI-A
-
-
 <div align="center">
 
 # 🪟 Glassmorphism Login Page
@@ -84,24 +59,15 @@ Add your project screenshots here.
 - Minimal and elegant layout
 - Purple and blue gradient aesthetics
 
-## 🚀 Getting Started
-
-1. Clone this repository.
-
-   git clone YOUR_REPOSITORY_LINK
-
-2. Open the project folder.
-
-3. Open index.html in your browser.
-
 ## 📂 Project Structure
 
 ```text
 Glassmorphism-Login/
 │
 ├── index.html
-├── style.css
-├── script.js
 ├── assets/
 │   └── preview.png
 └── README.md
+
+## 👩‍💻 Developer
+VARSHALI-A
