@@ -47,10 +47,6 @@ and visually appealing user experience.
 | CSS3 | Styling & Glass Effects |
 | JavaScript | Interactive Features (if used) |
 
-## 📸 Project Preview
-
-Add your project screenshots here.
-
 ## 🎨 Design Highlights
 
 - Transparent glass cards
