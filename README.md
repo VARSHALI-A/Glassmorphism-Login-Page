@@ -59,8 +59,6 @@ and visually appealing user experience.
 Glassmorphism-Login/
 │
 ├── index.html
-├── assets/
-│   └── preview.png
 └── README.md
 
 ## 👩‍💻 Developer
